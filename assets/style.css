@@ -281,4 +281,7 @@ img{max-width:100%;height:auto}
 .book-one-link{margin:.85rem auto 1.1rem;max-width:36rem;font-size:1.05rem;line-height:1.55;color:#3d332d}
 .book-one-link a{color:#7c2938;text-underline-offset:4px}
 
-.abc-cite{overflow-wrap:anywhere}
+.video-wrap{position:relative;width:100%;aspect-ratio:16/9;margin:.6rem 0;background:#1b1612;border-radius:6px;overflow:hidden}
+.video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-cite,.abc-cite{overflow-wrap:anywhere}
+@media print{.video-wrap{display:none}}
